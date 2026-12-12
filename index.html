@@ -307,11 +307,19 @@
 
     @media (max-width: 767px) {
       .internship-slider {
-        gap: 16px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        overflow: visible;
+        padding-bottom: 0;
+        scroll-snap-type: none;
+        cursor: default;
       }
 
       .internship-slide {
-        flex-basis: 82%;
+        flex: none;
+        width: 100%;
+        opacity: 1;
       }
     }
 
@@ -348,11 +356,19 @@
 
     @media (max-width: 767px) {
       .project-slider {
-        gap: 16px;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 24px;
+        overflow: visible;
+        padding-bottom: 0;
+        scroll-snap-type: none;
+        cursor: default;
       }
 
       .project-slide {
-        flex-basis: 82%;
+        flex: none;
+        width: 100%;
+        opacity: 1;
       }
     }
 
